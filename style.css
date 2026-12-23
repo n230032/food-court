@@ -1,0 +1,354 @@
+/* Royal colour theme */
+
+:root {
+    --olive: #414B24;
+    --dark: #293216;
+    --cream: #FFF8E7;
+    --gold: #C49B36;
+    --light-gold: #F5D779;
+    --text: #292B1D;
+}
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: var(--olive);
+    color: var(--cream);
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 5px solid var(--gold);
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: var(--light-gold);
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+/* Navigation bar */
+
+nav {
+    background: var(--dark);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+}
+
+nav a {
+    color: var(--cream);
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+/* Main content */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background: #FFFDF5;
+    border: 1px solid #D9C78D;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: var(--olive);
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--gold);
+}
+
+h3 {
+    font-family: Georgia, serif;
+    color: var(--olive);
+}
+
+/* Home section */
+
+.hero {
+    background: var(--olive);
+    color: var(--cream);
+    text-align: center;
+    padding: 55px 20px;
+    border: 3px solid var(--gold);
+}
+
+.hero h2 {
+    color: var(--light-gold);
+    font-size: 35px;
+    border: none;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+
+button,
+.btn {
+    background: var(--olive);
+    color: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Search and category */
+
+.filters,
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 18px 0;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    background: white;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid var(--gold);
+}
+
+/* Food menu grid */
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Food cards */
+
+.food {
+    background: var(--cream);
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(65,75,36,0.3);
+}
+
+.food img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #E6DDC2;
+}
+
+.food .info {
+    padding: 15px;
+}
+
+.food h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+}
+
+.food p {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.food small {
+    color: #78642C;
+}
+
+.food button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* Shopping cart */
+
+.cartrow {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #D9C78D;
+}
+
+.cartrow span {
+    flex: 1;
+    min-width: 150px;
+}
+
+.bill {
+    background: #F1EAD4;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    border: 1px solid var(--gold);
+}
+
+.bill p {
+    margin-bottom: 8px;
+}
+
+.bill h3 {
+    margin: 12px 0;
+    color: var(--dark);
+}
+
+/* JavaScript output */
+
+pre {
+    background: #F1EAD4;
+    color: var(--dark);
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 12px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    min-height: 40px;
+}
+
+form {
+    margin-top: 15px;
+}
+
+ul {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+/* Footer */
+
+footer {
+    background: var(--dark);
+    color: var(--cream);
+    text-align: center;
+    padding: 25px;
+    border-top: 4px solid var(--gold);
+}
+
+/* Back to top */
+
+#top {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: var(--olive);
+    color: var(--cream);
+    padding: 10px 15px;
+    border: 1px solid var(--gold);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+#top[hidden] {
+    display: none;
+}
+
+/* Mobile responsive */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 7px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filters input,
+    .filters select {
+        width: 100%;
+    }
+}
